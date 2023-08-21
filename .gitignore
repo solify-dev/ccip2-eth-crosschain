@@ -1,5 +1,4 @@
 cache/
-.env
 */.DS_store
 .DS_store
 broadcast/
@@ -10,3 +9,8 @@ node_modules
 lib
 *.log
 *.lock
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
